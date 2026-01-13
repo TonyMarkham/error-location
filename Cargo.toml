@@ -1,0 +1,21 @@
+[package]
+name = "error-location"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85.0"
+authors = ["49080394+TonyMarkham@users.noreply.github.com"]
+license = "MIT"
+description = "A lightweight utility for capturing and displaying error locations in Rust"
+repository = "https://github.com/TonyMarkham/error-location"
+documentation = "https://docs.rs/error-location"
+keywords = ["error", "location", "debugging", "panic", "tracing"]
+categories = ["development-tools::debugging", "rust-patterns"]
+readme = "README.md"
+
+[dependencies]
+
+[dev-dependencies]
+
+[package.metadata.docs.rs]
+all-features = true
+rustdoc-args = ["--cfg", "docsrs"]
